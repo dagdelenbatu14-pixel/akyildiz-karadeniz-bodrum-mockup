@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<title>Akyıldız Karadeniz · Çarşı, Bodrum · Karadeniz Mutfağı</title>
+<meta name="description" content="Bodrum Çarşı'da hamsi, muhlama, mıhlama ve kuymak. Trabzon'dan Bodrum'a, üç kuşaklık bir Karadeniz sofrası."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+:root {
+  --pine: #2d4a3e;
+  --pine-2: #1a2a22;
+  --storm: #3a5266;
+  --copper: #a87038;
+  --copper-2: #8a5a2a;
+  --paper: #f4ecd9;
+  --paper-2: #e9dec3;
+  --ink: #161e1a;
+  --muted: rgba(22,30,26,.62);
+  --line: rgba(22,30,26,.14);
+  --line-on-dark: rgba(244,236,217,.18);
+  --pad: clamp(20px, 5vw, 64px);
+  --max: 1260px;
+  --f-display: "Cormorant Garamond", serif;
+  --f-body: "Inter", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: var(--f-body); color: var(--ink); background: var(--paper); line-height: 1.7; -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--pad); }
+section { padding: clamp(80px, 14vw, 160px) 0; }
+
+.nav { position: sticky; top: 0; z-index: 30; background: rgba(244,236,217,.94); backdrop-filter: blur(12px); padding: 18px 0; border-bottom: 1px solid var(--line); }
+.nav__inner { display: flex; align-items: center; justify-content: space-between; }
+.brand { font-family: var(--f-display); font-style: italic; font-weight: 500; font-size: 1.55rem; color: var(--pine); text-decoration: none; line-height: 1; }
+.brand small { display: block; font-family: var(--f-body); font-style: normal; font-size: .64rem; letter-spacing: .3em; text-transform: uppercase; color: rgba(22,30,26,.55); margin-top: 6px; }
+.nav__cta { font-size: .78rem; padding: 11px 24px; background: var(--pine); color: var(--paper); text-decoration: none; letter-spacing: .14em; text-transform: uppercase; font-weight: 500; border-radius: 999px; }
+
+.hero { padding: clamp(80px, 14vw, 160px) 0 clamp(60px, 10vw, 120px); background: var(--paper); position: relative; overflow: hidden; }
+.hero::before { content: ''; position: absolute; top: -100px; right: -120px; width: 460px; height: 460px; border-radius: 50%; background: radial-gradient(circle, rgba(45,74,62,.18), transparent 70%); pointer-events: none; }
+.hero::after { content: ''; position: absolute; bottom: -180px; left: -120px; width: 440px; height: 440px; border-radius: 50%; background: radial-gradient(circle, rgba(168,112,56,.14), transparent 70%); pointer-events: none; }
+.hero__eyebrow { font-size: .72rem; letter-spacing: .32em; text-transform: uppercase; color: var(--copper-2); margin: 0 0 32px; position: relative; }
+.hero h1 { font-family: var(--f-display); font-weight: 400; font-size: clamp(2.6rem, 7.4vw, 5.4rem); line-height: 1.04; margin: 0 0 16px; max-width: 940px; letter-spacing: -0.008em; position: relative; }
+.hero h1 em { font-style: italic; color: var(--pine); }
+.hero__sub { font-size: 1.1rem; max-width: 580px; color: var(--muted); margin: 32px 0 44px; position: relative; }
+.cta-row { display: flex; gap: 14px; flex-wrap: wrap; position: relative; }
+.btn { display: inline-flex; align-items: center; gap: 10px; padding: 16px 32px; text-decoration: none; font-size: .82rem; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; transition: background .2s ease, color .2s ease; border-radius: 0; }
+.btn-primary { background: var(--pine); color: var(--paper); }
+.btn-primary:hover { background: var(--pine-2); }
+.btn-ghost { color: var(--pine); border: 1px solid var(--pine); }
+.btn-ghost:hover { background: var(--pine); color: var(--paper); }
+
+.hero__divider { margin-top: 84px; padding-top: 32px; border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; position: relative; }
+.hero__divider div { display: flex; flex-direction: column; gap: 6px; }
+.hero__divider dt { font-size: .64rem; letter-spacing: .28em; text-transform: uppercase; color: rgba(22,30,26,.5); }
+.hero__divider dd { margin: 0; font-family: var(--f-display); font-style: italic; font-size: 1.45rem; color: var(--copper-2); }
+
+.section-head { max-width: 720px; margin: 0 auto 88px; text-align: center; }
+.section-head .eyebrow { font-size: .72rem; letter-spacing: .32em; text-transform: uppercase; color: var(--copper-2); margin: 0 0 18px; }
+.section-head h2 { font-family: var(--f-display); font-weight: 400; font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1.08; margin: 0 0 18px; }
+.section-head h2 em { font-style: italic; color: var(--pine); }
+.section-head p { color: rgba(22,30,26,.7); max-width: 500px; margin: 0 auto; font-size: 1.04rem; }
+
+.services { background: var(--paper-2); }
+.services__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+.service { padding: 36px 28px; background: var(--paper); position: relative; border-top: 3px solid var(--copper); }
+.service__num { font-family: var(--f-display); font-style: italic; font-size: 1.1rem; color: var(--copper-2); margin-bottom: 18px; }
+.service h3 { font-family: var(--f-display); font-weight: 500; font-size: 1.55rem; margin: 0 0 12px; color: var(--pine); }
+.service p { color: rgba(22,30,26,.74); font-size: .94rem; margin: 0 0 22px; }
+.service ul { list-style: none; padding: 0; margin: 0; }
+.service li { padding: 8px 0; border-top: 1px solid rgba(22,30,26,.1); font-size: .86rem; color: rgba(22,30,26,.76); }
+.service li:first-child { border-top: 0; padding-top: 0; }
+
+.timeline { background: var(--pine); color: var(--paper); }
+.timeline .section-head h2, .timeline .section-head .eyebrow, .timeline .section-head p { color: var(--paper); }
+.timeline .section-head h2 em { color: var(--copper); }
+.timeline .section-head .eyebrow { color: var(--copper); opacity: 1; }
+.timeline .section-head p { color: rgba(244,236,217,.72); }
+.timeline__grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 24px; }
+.tl { padding-top: 24px; border-top: 1px solid var(--line-on-dark); }
+.tl__time { font-family: var(--f-display); font-style: italic; font-size: 1.5rem; color: var(--copper); margin-bottom: 8px; }
+.tl__title { font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: rgba(244,236,217,.9); margin-bottom: 14px; }
+.tl__desc { font-size: .88rem; color: rgba(244,236,217,.72); }
+
+.about { background: var(--paper); }
+.about__grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(48px, 8vw, 120px); align-items: center; }
+.about__text .eyebrow { font-size: .72rem; letter-spacing: .32em; text-transform: uppercase; color: var(--copper-2); margin: 0 0 18px; }
+.about__text h2 { font-family: var(--f-display); font-weight: 400; font-size: clamp(2.2rem, 4.5vw, 3.2rem); line-height: 1.08; margin: 0 0 22px; }
+.about__text h2 em { font-style: italic; color: var(--pine); }
+.about__text p { color: rgba(22,30,26,.82); font-size: 1.06rem; margin: 1em 0; max-width: 480px; }
+.about__panel { background: var(--paper-2); border: 1px solid var(--line); padding: 44px; position: relative; }
+.about__panel::before { content: ''; position: absolute; top: 0; left: 0; width: 60px; height: 3px; background: var(--copper); }
+.about__panel h4 { font-family: var(--f-display); font-style: italic; font-size: 1.42rem; margin: 0 0 6px; color: var(--pine); }
+.about__panel small { font-size: .74rem; letter-spacing: .18em; text-transform: uppercase; color: rgba(22,30,26,.55); display: block; margin-bottom: 24px; }
+.about__panel dl { display: grid; grid-template-columns: 1fr; gap: 14px; margin: 0; }
+.about__panel dl > div { display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: 1px solid var(--line); gap: 12px; }
+.about__panel dl > div:last-child { border-bottom: 0; padding-bottom: 0; }
+.about__panel dt { font-size: .74rem; letter-spacing: .14em; text-transform: uppercase; color: rgba(22,30,26,.55); }
+.about__panel dd { margin: 0; font-family: var(--f-display); font-style: italic; font-size: 1.16rem; color: var(--copper-2); text-align: right; }
+
+.proof { background: var(--paper-2); }
+.proof__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.quote { padding: 32px; background: var(--paper); border-top: 2px solid var(--copper); }
+.quote p { font-family: var(--f-display); font-style: italic; font-size: 1.18rem; line-height: 1.5; margin: 0 0 22px; color: var(--ink); }
+.quote footer { font-size: .76rem; letter-spacing: .16em; text-transform: uppercase; color: rgba(22,30,26,.55); }
+
+.final { background: var(--pine-2); color: var(--paper); text-align: center; position: relative; overflow: hidden; }
+.final::before { content: ''; position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); width: 720px; height: 720px; border-radius: 50%; background: radial-gradient(circle, rgba(168,112,56,.22), transparent 70%); pointer-events: none; }
+.final h2 { font-family: var(--f-display); font-weight: 400; font-size: clamp(2.4rem, 5.4vw, 4rem); line-height: 1.06; margin: 0 auto 22px; max-width: 800px; color: var(--paper); position: relative; }
+.final h2 em { font-style: italic; color: var(--copper); }
+.final p { color: rgba(244,236,217,.82); font-size: 1.06rem; margin: 0 auto 40px; max-width: 520px; position: relative; }
+.final .btn-primary { background: var(--copper); color: var(--pine-2); }
+.final .btn-primary:hover { background: var(--paper); color: var(--pine-2); }
+.final .btn-ghost { color: var(--paper); border-color: var(--paper); }
+.final .btn-ghost:hover { background: var(--paper); color: var(--pine-2); }
+.final .cta-row { position: relative; }
+
+.foot { background: var(--ink); color: rgba(244,236,217,.55); padding: 32px 0; font-size: .82rem; }
+.foot__inner { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+
+.reveal { opacity: 0; transform: translateY(20px); transition: opacity .9s ease, transform .9s ease; }
+.reveal.in { opacity: 1; transform: none; }
+
+@media (max-width: 900px) {
+  .services__grid { grid-template-columns: 1fr 1fr; }
+  .proof__grid { grid-template-columns: 1fr; }
+  .timeline__grid { grid-template-columns: 1fr 1fr; }
+  .about__grid { grid-template-columns: 1fr; }
+  .hero__divider { grid-template-columns: 1fr 1fr; gap: 18px; }
+}
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { transition: none !important; } }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Akyıldız Karadeniz Restaurant",
+  "description": "Bodrum Çarşı'da Karadeniz mutfağı — hamsi, muhlama, kuymak, mıhlama. Trabzon'dan Bodrum'a üç kuşak.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Çarşı, Çarşı Sokak",
+    "addressLocality": "Bodrum",
+    "addressRegion": "Muğla",
+    "postalCode": "48400",
+    "addressCountry": "TR"
+  },
+  "telephone": "+90 252 313 57 16",
+  "servesCuisine": ["Karadeniz Mutfağı", "Hamsi", "Muhlama", "Pide"],
+  "priceRange": "$$",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.7",
+    "reviewCount": "346"
+  },
+  "openingHours": "Mo-Su 11:30-00:30",
+  "acceptsReservations": "True"
+}
+</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="#top">Akyıldız<small>Karadeniz · Bodrum Çarşı</small></a>
+    <a class="nav__cta" href="#iletisim">Masa Ayırt</a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <p class="hero__eyebrow">Bodrum Çarşı · Trabzon'dan Bodrum'a · 1987'den Beri</p>
+    <h1>Karadeniz'in <em>sisi</em> ile Egenin güneşi, aynı masada.</h1>
+    <p class="hero__sub">Çarşı Sokak'ın orta köşesinde, bakır tepsilerde hamsi, taze fırından muhlama, kuymak ve mıhlama. Akyıldız ailesi 1987'de Trabzon Of'tan Bodrum'a taşıdı — bugün üçüncü kuşak ocağı yakıyor.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://wa.me/902523135716" target="_blank" rel="noopener">Masa Ayırt</a>
+      <a class="btn btn-ghost" href="#mutfak">Menüye Göz At</a>
+    </div>
+    <dl class="hero__divider">
+      <div><dt>Yıl</dt><dd>1987'den beri</dd></div>
+      <div><dt>Kuşak</dt><dd>Üçüncü el</dd></div>
+      <div><dt>Tereyağı</dt><dd>Of köyünden</dd></div>
+      <div><dt>Hamsi</dt><dd>Aralık · şubat</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="services" id="mutfak">
+  <div class="wrap">
+    <header class="section-head">
+      <span class="eyebrow">Sofra</span>
+      <h2>Karadeniz'in <em>dört imzası,</em> bir Ege masasında.</h2>
+      <p>Tereyağı Of'tan, mısır unu Trabzon'dan, hamsi mevsiminde Hopa'dan. Tarifler değişmedi — sadece yer değişti.</p>
+    </header>
+    <div class="services__grid">
+      <article class="service reveal">
+        <div class="service__num">— I.</div>
+        <h3>Hamsi Tava</h3>
+        <p>Mevsimde Hopa'dan günlük gelen taze hamsi, mısır unu, sıcak yağda kızartma. Yanında salata.</p>
+        <ul>
+          <li>Aralık — şubat mevsimi</li>
+          <li>Günlük taze</li>
+          <li>Mısır unu kaplama</li>
+          <li>Limon · soğan</li>
+        </ul>
+      </article>
+      <article class="service reveal">
+        <div class="service__num">— II.</div>
+        <h3>Muhlama</h3>
+        <p>Of tereyağı, kolot peyniri, mısır unu — bakır sahanda eritilir, masaya kaynar gelir.</p>
+        <ul>
+          <li>Of tereyağı · kolot</li>
+          <li>Bakır sahanda servis</li>
+          <li>Köy ekmeği eşliğinde</li>
+          <li>Tek başına ya da paylaşımlı</li>
+        </ul>
+      </article>
+      <article class="service reveal">
+        <div class="service__num">— III.</div>
+        <h3>Kuymak</h3>
+        <p>Sabah kahvaltısının kralı — mısır unu, tereyağı, kolot peyniri. Yumuşak, kuvvetli, gerçek.</p>
+        <ul>
+          <li>Klasik Trabzon usulü</li>
+          <li>Sabah · brunch</li>
+          <li>Bal · pekmez yanında</li>
+          <li>Köy yumurtası ile</li>
+        </ul>
+      </article>
+      <article class="service reveal">
+        <div class="service__num">— IV.</div>
+        <h3>Karadeniz Pidesi</h3>
+        <p>İnce uzun pide hamuru, kıymalı, kuşbaşılı, kaşarlı. Taş fırından çıkış sırası uzun olabilir.</p>
+        <ul>
+          <li>Kıymalı · kuşbaşılı</li>
+          <li>Kaşarlı · yumurtalı</li>
+          <li>Karadeniz usulü ince</li>
+          <li>Taze tereyağı serpme</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="timeline">
+  <div class="wrap">
+    <header class="section-head">
+      <span class="eyebrow">Bir Akşamın Akışı</span>
+      <h2>Sahanın <em>çıngırağından</em> son çayına.</h2>
+      <p>Mutfak sabah erken açılır, gecenin yarısı son sahan masadan kalkar.</p>
+    </header>
+    <div class="timeline__grid">
+      <div class="tl reveal">
+        <div class="tl__time">11:30</div>
+        <div class="tl__title">Açılış</div>
+        <p class="tl__desc">Tereyağı eritilir, ilk muhlamalar ocağa girer.</p>
+      </div>
+      <div class="tl reveal">
+        <div class="tl__time">13:00</div>
+        <div class="tl__title">Brunch Saati</div>
+        <p class="tl__desc">Geç kahvaltı için kuymak, mıhlama, yumurta servisi.</p>
+      </div>
+      <div class="tl reveal">
+        <div class="tl__time">18:00</div>
+        <div class="tl__title">Akşam Sofrası</div>
+        <p class="tl__desc">Pide fırını yanar, hamsi mevsiminde kızartma başlar.</p>
+      </div>
+      <div class="tl reveal">
+        <div class="tl__time">21:30</div>
+        <div class="tl__title">Geç Servis</div>
+        <p class="tl__desc">Bakır sahanlar masalara çıngırakla gelir — yandı, dikkat.</p>
+      </div>
+      <div class="tl reveal">
+        <div class="tl__time">00:30</div>
+        <div class="tl__title">Son Çay</div>
+        <p class="tl__desc">Demli Of çayı, lokum, mutfak son ışıkları söndürür.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <div class="wrap about__grid">
+    <div class="about__text reveal">
+      <span class="eyebrow">Hikâye</span>
+      <h2>Trabzon Of'tan <em>Bodrum Çarşı'sına,</em> üç kuşak.</h2>
+      <p>Mehmet Akyıldız 1987'de Of'tan Bodrum'a indi. İlk dükkân Çarşı Sokak'ta dört masalıydı — sadece muhlama ve kuymak vardı. Yıllar içinde menü genişledi, ama tarifler aynı kaldı.</p>
+      <p>Bugün torunu Emrah ocağı yönetiyor. Tereyağı hâlâ Of köyünden, mısır unu hâlâ Çaykara değirmeninden, hamsi hâlâ Hopa'dan geliyor. Bodrum'da ısrarla bir Karadeniz adası.</p>
+    </div>
+    <aside class="about__panel reveal">
+      <h4>Sezon · 2025</h4>
+      <small>Bir yılın temel rakamları</small>
+      <dl>
+        <div><dt>Kuruluş</dt><dd>1987</dd></div>
+        <div><dt>Hamsi mevsimi</dt><dd>~14 hafta</dd></div>
+        <div><dt>Of tereyağı / ay</dt><dd>48 kg</dd></div>
+        <div><dt>Bakır sahan</dt><dd>34 adet (1987'den)</dd></div>
+        <div><dt>Ekip</dt><dd>4 ocakbaşı · 5 servis</dd></div>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<section class="proof">
+  <div class="wrap">
+    <header class="section-head">
+      <span class="eyebrow">Söylenenler</span>
+      <h2>Misafirlerden <em>birkaç söz.</em></h2>
+    </header>
+    <div class="proof__grid">
+      <blockquote class="quote reveal">
+        <p>"Of'ta yedim, İstanbul'da yedim, Bodrum'da yedim — Akyıldız'ın muhlaması annemin sahanına en yakın olanı."</p>
+        <footer>— Hasan B. · Of · Mart 2025</footer>
+      </blockquote>
+      <blockquote class="quote reveal">
+        <p>"Hamsi mevsiminde haftada iki kere geliyoruz. Tereyağı kokusu Çarşı Sokak'tan duyuluyor."</p>
+        <footer>— Ayşegül T. · Bodrum · Ocak 2025</footer>
+      </blockquote>
+      <blockquote class="quote reveal">
+        <p>"Bodrum'da Karadeniz beklemiyordum. Bakır sahan masaya geldiğinde bir an Rize'deydim."</p>
+        <footer>— Onur E. · Ankara · Ağustos 2025</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="final" id="iletisim">
+  <div class="wrap">
+    <h2>Bir akşam <em>bakır sahanın</em> başına oturun.</h2>
+    <p>Hamsi mevsiminde hafta sonları masa erken dolar. WhatsApp ile yazarsanız aynı gün dönüş yapıyoruz.</p>
+    <div class="cta-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="https://wa.me/902523135716" target="_blank" rel="noopener">WhatsApp · Masa Ayırt</a>
+      <a class="btn btn-ghost" href="tel:+902523135716">(0252) 313 57 16</a>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap foot__inner">
+    <span>© 2026 Akyıldız Karadeniz · Çarşı Sokak, Bodrum</span>
+    <span>@akyildizkaradeniz</span>
+  </div>
+</footer>
+
+<script>
+const io = new IntersectionObserver((es) => {
+  es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
